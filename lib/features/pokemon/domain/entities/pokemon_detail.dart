@@ -14,6 +14,10 @@ class PokemonDetail extends Equatable {
   final String? genus;
   final String? description;
 
+  String get imageUrl => ApiConstants.artworkUrl(id);
+  String? get primaryType => types.isEmpty ? null : types.first;
+  int get totalStats => stats.fold(0, (sum, s) => sum + s.value);
+
   const PokemonDetail({
     required this.id,
     required this.name,
