@@ -11,6 +11,8 @@ class PokemonDetail extends Equatable {
   final List<PokemonStat> stats;
   final List<PokemonAbility> abilities;
   final List<EvolutionStage> evolutions;
+  final String? genus;
+  final String? description;
 
   const PokemonDetail({
     required this.id,
@@ -21,6 +23,8 @@ class PokemonDetail extends Equatable {
     required this.stats,
     required this.abilities,
     required this.evolutions,
+    this.genus,
+    this.description,
   });
 
   @override
@@ -33,6 +37,8 @@ class PokemonDetail extends Equatable {
     stats,
     abilities,
     evolutions,
+    genus,
+    description,
   ];
 }
 
